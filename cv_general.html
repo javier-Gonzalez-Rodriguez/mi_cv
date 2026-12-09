@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum Vitae — Javier González Rodríguez</title>
+<style>
+    :root { 
+        --accent:#1f4e79; 
+        --text:#222; 
+        --muted:#555; 
+        --bg:#f2f4f7; 
+    }
+    * { 
+        box-sizing:border-box; 
+    }
+    body { 
+        margin:0; background:var(--bg); font-family:"Segoe UI",Helvetica,Arial,sans-serif; color:var(--text); line-height:1.5; 
+    }
+    .page { 
+        max-width:820px; 
+        margin:24px auto; 
+        background:#fff; 
+        box-shadow:0 2px 12px rgba(0,0,0,.12); 
+    }
+    header { 
+        background:var(--accent); 
+        color:#fff; 
+        padding:32px 40px; 
+    }
+    header h1 { 
+        margin:0; 
+        font-size:2rem; 
+        letter-spacing:.04em; 
+        text-transform:uppercase; 
+    }
+
+    header .column {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .photo {
+        width: 120px; height: 120px;
+        border: 2px solid var(--green);
+        border-radius: 8px;
+        background: var(--green-light);
+        display: flex; align-items: center; justify-content: center;
+        color: var(--green);
+        font-size: 40px; font-weight: 700;
+        flex-shrink: 0;
+        overflow: hidden;
+    }
+
+    .photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        display: block; 
+    }
+
+    .contact { 
+        margin-top:16px; 
+        display:flex; 
+        flex-wrap:wrap; 
+        gap:8px 24px; 
+        font-size:.95rem; 
+    }
+    .contact a { 
+        color:#fff; 
+        text-decoration:none; 
+    }
+    .badge { 
+        margin-top:14px; 
+        display:inline-block; 
+        background:rgba(255,255,255,.18); 
+        padding:4px 12px; 
+        border-radius:999px; 
+        font-size:.9rem; 
+    }
+    main { 
+        padding:8px 40px 32px; 
+    }
+    section { 
+        margin-top:24px; 
+    }
+    h2 { 
+        color:var(--accent); 
+        font-size:1.05rem; 
+        text-transform:uppercase; 
+        letter-spacing:.08em; 
+        border-bottom:2px solid var(--accent); 
+        padding-bottom:4px; 
+        margin:0 0 12px; 
+    }
+    .item { 
+        margin-bottom:10px; 
+    }
+    .item strong { 
+        display:block; 
+    }
+    .item span { 
+        color:var(--muted); 
+        font-size:.95rem; 
+    }
+    .skills {
+        display:grid; 
+        grid-template-columns:repeat(2,1fr); 
+        gap:14px 24px; 
+    }
+    .skills h3 { 
+        margin:0; 
+        font-size:1rem; 
+    }
+    .skills p { 
+        margin:2px 0 0; 
+        color:var(--muted); 
+        font-size:.95rem; 
+    }
+    .skills .full { 
+        grid-column:1 / -1; 
+    }
+    .langs { 
+        display:flex;
+        gap:32px; 
+        flex-wrap:wrap; 
+    }
+    footer { 
+        text-align:center; 
+        color:var(--muted); 
+        font-size:.8rem; 
+        padding:12px; 
+        border-top:1px solid #e3e6ea; 
+    }
+    @media (max-width:600px){ 
+        header,main{
+            padding-left:20px;
+            padding-right:20px;
+        } 
+        .skills{
+            grid-template-columns:1fr;
+        } 
+    
+    }
+    @media print { 
+        body{
+            background:#fff;
+        } 
+        .page{
+            margin:0;
+            box-shadow:none;
+            max-width:none;
+        } 
+        header{
+            -webkit-print-color-adjust:exact;
+            print-color-adjust:exact;
+        } 
+    }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="column">
+        <div class="photo">
+            <img src="./foto_retocada.png" alt="">
+        </div>
+        <div>
+            <h1>Javier González Rodríguez</h1>
+            <div class="contact">
+                <a href="mailto:javiergr1234@gmail.com">📧 javiergr1234@gmail.com</a>
+                <a href="tel:+34665317309">📱 +34 665 317 309</a>
+                <span>🚗 Carnet B (Vehículo propio)</span>
+            </div>
+            <div class="badge">📌 Inscrito en el Sistema Nacional de Garantía Juvenil</div>
+        </div>
+    </div>
+    
+  </header>
+
+  <main>
+    <section>
+      <h2>Perfil profesional</h2>
+      <p>Trabajador responsable, dinámico y comprometido, con gran capacidad de adaptación y disposición para aprender rápidamente nuevas tareas. Cuento con buena condición física y aptitud para trabajar tanto de forma individual como en equipo en entornos logísticos exigentes. Destaco por mi puntualidad, fiabilidad, atención al detalle y estricto cumplimiento de las normas de seguridad e higiene laboral.</p>
+    </section>
+
+    <section>
+        <h2>Formación académica y certificados</h2>
+        <div class="item">
+            <strong>Educación Secundaria Obligatoria (ESO)</strong>
+            <span>Título Oficial de Educación Secundaria</span>
+        </div>
+        <div class="item">
+            <strong>Certificado de Operador de Carretillas Elevadoras</strong>
+            <span>Carnet de Carretillero / Formación práctica y teórica en prevención</span>
+        </div>
+        <div class="item">
+            <strong>Formación en ofimática e informática</strong>
+            <span>Título Oficial de Sistemas Microinformáticos y Redes</span>
+        </div>
+    </section>
+
+    <section>
+      <h2>Competencias y habilidades</h2>
+      <div class="skills">
+        <div>
+          <h3>Manejo de maquinaria</h3>
+          <p>Operación segura de carretillas elevadoras con rigor en prevención de riesgos.</p>
+        </div>
+        <div>
+          <h3>Gestión de almacén</h3>
+          <p>Rapidez y precisión en preparación de pedidos (picking), empaquetado y rotación.</p>
+        </div>
+        <div>
+          <h3>Rendimiento bajo presión</h3>
+          <p>Mantengo alto nivel de productividad y calma durante picos de carga de trabajo.</p>
+        </div>
+        <div>
+          <h3>Trabajo en equipo</h3>
+          <p>Actitud colaborativa, excelente comunicación y puntualidad.</p>
+        </div>
+        <div>
+          <h3>atención al cliente</h3>
+          <p>Trato amable y profesional, capacidad de escucha y resolución eficaz de consultas e incidencias.</p>
+        </div>
+        <div>
+          <h3>Manejo de programas de ofimática</h3>
+          <p>Conocimientos de herramientas ofimáticas para la gestión de documentos, hojas de cálculo y tareas administrativas.</p>
+        </div>
+        <div>
+          <h3>Gestion administrativa y tramites</h3>
+          <p>Organización y gestión de documentación, cumplimentación de formularios y realización de trámites administrativos.</p>
+        </div>
+        <div class="full">
+          <h3>Seguridad e higiene</h3>
+          <p>Compromiso estricto con el mantenimiento, limpieza y normativas de calidad en la zona de trabajo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Idiomas</h2>
+      <div class="langs">
+        <div><strong>Español:</strong> Nativo</div>
+        <div><strong>Inglés:</strong> Nivel B2</div>
+      </div>
+    </section>
+  </main>
+  <footer>Curriculum Vitae — Javier González Rodríguez</footer>
+</div>
+</body>
+</html>
